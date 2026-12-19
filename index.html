@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moi Notebook AI · Every gift, remembered</title>
+<meta name="description" content="A web app that keeps a family's moi notebook searchable and suggests what to give back. UI/UX case study prototype by Thiyagarajan P.">
+<meta name="theme-color" content="#7A1F2B">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,700&family=Kavivanar&family=Noto+Sans:wght@400;600;700&family=Noto+Serif+Tamil:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="stage">
+  <aside class="intro" aria-label="About this prototype">
+    <p class="eyebrow">UI/UX case study · 2026</p>
+    <h1>Moi Notebook AI</h1>
+    <p class="ta">மொய் நோட்டு, நினைவில் எப்போதும்</p>
+    <p class="lead">Every gift, remembered. Search your family’s moi record village first, see what each family gave, and get a give-back suggestion based on your family’s own rule.</p>
+    <ul class="tries">
+      <li>Tap the invitation card to see a give-back suggestion</li>
+      <li>Search “Vathala” to find families by village</li>
+      <li>Try <b>Scan</b> with the sample notebook page</li>
+      <li>Start a function and record moi at the table</li>
+    </ul>
+    <p class="note">Your data stays on this device. The scan uses a sample page: reading real handwriting needs an AI service, which this prototype doesn’t connect to.</p>
+    <p class="by">Designed and built by Thiyagarajan P</p>
+  </aside>
+  <main id="app" class="phone" aria-live="polite"></main>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
